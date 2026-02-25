@@ -535,6 +535,12 @@ html[data-theme="light"] .day__kicker {
   font-weight: 700;
 }
 
+@media (min-width: 481px) {
+  .timeline li {
+    grid-template-columns: 100px 1fr;
+  }
+}
+
 @media (max-width: 480px) {
   .timeline li {
     grid-template-columns: 1fr;
