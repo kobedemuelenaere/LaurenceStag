@@ -833,6 +833,42 @@ html[data-theme="light"] .itinerary .callout--strong {
   border: 1px solid var(--line);
   background: rgba(165, 14, 37, 0.14);
   color: var(--text);
+
+/* Thema section (Albanian Maffia chapter) */
+.themaSection {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--trip-bg) 0%, var(--bg) 100%);
+}
+
+.themaSection .chapter__kicker {
+  color: var(--trip-accent);
+}
+
+.themaSection .chapter__title {
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.themaBody {
+  margin-top: 20px;
+}
+
+.themaBody h3 {
+  margin: 24px 0 8px;
+  font-size: 16px;
+  font-weight: 750;
+  color: var(--trip-accent);
+}
+
+.themaBody h3:first-child {
+  margin-top: 0;
+}
+
+.themaBody .infoblock {
+  margin-top: 20px;
+}
 }
 
 html[data-theme="light"] .warn {
@@ -892,6 +928,7 @@ html[data-theme="light"] .flightCard {
 
 .flightCard__route {
   font-weight: 850;
+  color: var(--trip-accent);
   margin: 0 0 8px;
 }
 

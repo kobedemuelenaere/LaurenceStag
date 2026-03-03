@@ -16,7 +16,7 @@
     <header class="sticky" id="stickyHeader" aria-label="Scroll context">
       <div class="sticky__inner">
         <div class="sticky__left">
-          <div class="sticky__plan" id="stickyPlan">REIS</div>
+          <div class="sticky__plan" id="stickyPlan">ALGEMEEN</div>
           <div class="sticky__dayrow">
             <div class="sticky__day" id="stickyDay">Intro</div>
             <div class="sticky__meta" id="stickyMeta">—</div>
@@ -57,6 +57,7 @@
       </section>
 
       <section class="section intro">
+        <div class="sentinel" data-role="sentinel-plan" data-plan="ALGEMEEN"></div>
         <div class="container grid2">
           <div class="copy">
             <h2>Doel van de trip</h2>
@@ -83,6 +84,7 @@
 
       <!-- Itinerary: Shebenik + rafting -->
       <section class="itinerary" id="itinerary">
+        <div class="sentinel" data-role="sentinel-plan" data-plan="REIS"></div>
         <div class="container">
           <header class="chapter">
             <div class="chapter__kicker">ITINERARY</div>
@@ -251,31 +253,29 @@
           <div class="container grid2">
             <div class="copy">
               <div class="day__kicker">Dag 3 · Zondag 14 juni</div>
-              <h3>Rustige afsluiter & luchthaven</h3>
-              <p class="day__route">Dibra → chill stop (strand / stad / pool) → Tirana Airport</p>
+              <h3>Krujë hike of remote bergwandeling</h3>
+              <p class="day__route">Dibra → hike + wine-tasting picnic → Tirana Airport</p>
 
               <div class="infoblock">
-                <div class="infoblock__title">Opties (in voorkeur)</div>
-                <ol class="bullets bullets--tight">
-                  <li><strong>Cape Rodoni beach</strong> — zwemmen + verse vis lunch. Onze favoriet, maar timing en verkeer moeten meewerken.</li>
-                  <li><strong>Korte berghike</strong> — wandeling op een mooie berg onderweg. Kan ook gecombineerd worden met lunch. <em>Nog ideeën nodig van Elton: welke berg past qua route en timing?</em></li>
-                  <li><strong>Moderne Tirana + fancy lunch</strong> — logistiek simpel, goeie buffer voor luchthaven.</li>
-                  <li><strong>Pool / cocktail spot</strong> — Plan D bij slecht weer. Relaxed, makkelijke timing.</li>
-                </ol>
+                <div class="infoblock__title">Opties (enige opties momenteel)</div>
+                <ul class="bullets bullets--tight">
+                  <li><strong>Krujë hike</strong> — combineren met wine-tasting picnic. (Extra: Sari Saltik’s Shrine.)</li>
+                  <li><strong>Remote bergwandeling</strong> — combineren met wine-tasting picnic.</li>
+                </ul>
               </div>
 
               <div class="note">
-                <strong>Zaterdag wandelen?</strong> Er zit mogelijk ook ruimte op zaterdag voor een korte hike (bv. ochtend in Shebenik voor vertrek). Nog af te stemmen met Elton — we hebben nog enkele ideeën nodig.
+                <strong>Ochtend:</strong> vroeg opstaan — <strong>08:30 vertrekken</strong> (planning = vroeg; timing blijft wel flexibel).
               </div>
 
               <ul class="timeline">
                 <li>
                   <span class="timeline__time">Ochtend</span>
-                  <span class="timeline__text">Vertrek uit Dibra, rustig en ontspannen.</span>
+                  <span class="timeline__text">Vroeg opstaan. Vertrek rond <strong>08:30</strong> (flexibel waar nodig).</span>
                 </li>
                 <li>
                   <span class="timeline__time">Middag</span>
-                  <span class="timeline__text">Gekozen chill-activity (strand, stad, of pool).</span>
+                  <span class="timeline__text">Gekozen hike + <strong>wine-tasting picnic</strong>.</span>
                 </li>
                 <li>
                   <span class="timeline__time">17:00</span>
@@ -290,10 +290,6 @@
                   <span class="timeline__text">Vlucht FR8343 → Brussel S. Charleroi 23:00.</span>
                 </li>
               </ul>
-
-              <div class="note">
-                <strong>Wijnproeverij:</strong> Elton brengt lokale wijnen mee tijdens dag 1 of 2 — casual tasting bij het eten, geen formele winery.
-              </div>
             </div>
 
             <figure class="media">
@@ -302,21 +298,76 @@
                 alt="Winding river through green mountain valley with rocky slopes and distant peaks"
                 loading="lazy"
                 decoding="async" />
-              <figcaption>Zondag: rustige afsluiter, strand of stad naar voorkeur.</figcaption>
+              <figcaption>Zondag: hike + wine-tasting picnic, daarna luchthaven.</figcaption>
             </figure>
           </div>
         </section>
       </section>
 
+            <!-- ——— ALGEMEEN ——— -->
+
+      <section class="section mapSection" id="map">
+        <div class="sentinel" data-role="sentinel-plan" data-plan="ALGEMEEN"></div>
+        <div class="sentinel" data-role="sentinel-day" data-dayname="Algemeen"></div>
+        <div class="container">
+          <header class="chapter chapter--minor">
+            <h2>Route op de kaart</h2>
+          </header>
+          <div class="mapEmbed">
+            <iframe
+              src="https://www.google.com/maps/d/u/0/embed?mid=18tH8tZeOAE0mmHqT03TarZPTk0D8tt4&ehbc=2E312F&noprof=1"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section themaSection" id="thema">
+        <div class="container">
+          <header class="chapter">
+            <div class="chapter__kicker">THEMA</div>
+            <h2 class="chapter__title">Albanian Maffia</h2>
+            <p class="chapter__lead">We doen het weekend in het thema “Albanian Maffia”. We zoeken nog een duidelijke rode draad doorheen het weekend.</p>
+          </header>
+
+          <div class="themaBody">
+            <div class="copy">
+              <h3>Rode draad</h3>
+              <ul class="bullets">
+                <li>Welke taken en “kloterijen” we Laurence laten uitvoeren</li>
+                <li>Hoe we het verhaal opbouwen over meerdere dagen</li>
+                <li>Wie welke rol speelt (crew / locals / “boss” / “handlanger”)</li>
+              </ul>
+
+              <h3>Mogelijke opdrachten / ideeën</h3>
+              <ul class="bullets">
+                <li>Opdrachten tijdens paintball</li>
+                <li>Jackass-achtige praktijken</li>
+                <li>Blinddoek-opdrachtjes</li>
+              </ul>
+
+              <div class="infoblock">
+                <div class="infoblock__title">Opdrachten met locals</div>
+                <ul class="bullets bullets--tight">
+                  <li>Hij moet iets gaan vragen aan lokale oude vrouwen</li>
+                  <li>Locals zijn super vriendelijk maar spreken geen Engels</li>
+                  <li>Voorbeeld: hij moet een banaan proberen krijgen en daarvoor een aap uitbeelden</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="section practical" id="practical">
         <div class="container">
           <header class="chapter chapter--minor">
-            <h2>Praktische randvoorwaarden</h2>
-            <p class="chapter__lead">Kaders die de flow simpel houden.</p>
+            <h2>Praktisch</h2>
           </header>
 
           <section class="flightsBlock" aria-label="Vluchtdetails">
-            <div class="flightsBlock__title">Vluchten (belangrijk)</div>
+            <div class="flightsBlock__title">Vluchten</div>
             <div class="cards flightsBlock__cards" role="list">
               <article class="card flightCard" role="listitem">
                 <div class="flightCard__kicker">Heenvlucht</div>
@@ -367,6 +418,44 @@
 
           <div class="cards" role="list">
             <article class="card" role="listitem">
+              <h3>Betaling</h3>
+              <ul class="bullets bullets--tight">
+                <li><strong>10 tot 15%</strong> voorschot</li>
+                <li>Restbedrag graag <strong>cash</strong> meebrengen</li>
+              </ul>
+            </article>
+
+            <article class="card" role="listitem">
+              <h3>Benodigdheden</h3>
+              <ul class="bullets bullets--tight">
+                <li>Koplamp</li>
+                <li>Goede outdoorkledij</li>
+                <li>Warme kleren</li>
+                <li>Slaapgerief wordt volledig voor ons geregeld</li>
+              </ul>
+            </article>
+
+            <article class="card" role="listitem">
+              <h3>TODO — tegen 8 maart</h3>
+              <ul class="bullets bullets--tight">
+                <li>Iedereen denkt na over: ideeën voor de verhaallijn</li>
+                <li>Concrete opdrachten en kloterijen</li>
+                <li>Wat we zondag exact willen doen</li>
+                <li>Eventuele extra voorstellen</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="extra">
+        <div class="container">
+          <header class="chapter chapter--minor">
+            <h2>Extra informatie</h2>
+          </header>
+
+          <div class="cards" role="list">
+            <article class="card" role="listitem">
               <h3>Groep</h3>
               <ul class="bullets bullets--tight">
                 <li>10 mannen</li>
@@ -378,10 +467,9 @@
             <article class="card" role="listitem">
               <h3>Budget &amp; kosten</h3>
               <ul class="bullets bullets--tight">
-                <li><strong>Totaalbudget ter plaatse: max €6.000</strong> (hard cap – voldoende voor alles genoemd)</li>
+                <li><strong>Totaalbudget ter plaatse: max €6.000</strong> (hard cap)</li>
                 <li><strong>Inbegrepen:</strong> Transport, voertuigen, drivers, brandstof, accommodatie, eten, activiteiten, gidsen, logistiek, raki en bier</li>
                 <li><strong>Niet inbegrepen:</strong> Wijn &amp; cocktails (ter plaatse bijbetalen)</li>
-                <li>Gedetailleerde kostennota volgt zodra dag 3 definitief is</li>
               </ul>
             </article>
 
@@ -398,10 +486,9 @@
             <article class="card" role="listitem">
               <h3>Transport &amp; voertuigen</h3>
               <ul class="bullets bullets--tight">
-                <li><strong>Dag 1:</strong> Offroad-voertuigen/truck voor Shebenik (2h tot Fushë Studën, 45min hardcore offroad)</li>
+                <li><strong>Dag 1:</strong> Offroad-voertuigen/truck voor Shebenik</li>
                 <li><strong>Dag 2–3:</strong> Minibus met AC, chauffeur en gids</li>
-                <li><strong>Dezelfde gids</strong> hele weekend</li>
-                <li>Professionele voorzichtige chauffeurs (wisselend per regio)</li>
+                <li><strong>Dezelfde gids</strong> hele weekend + lokale gids in Shebenik</li>
                 <li>Alles gereden – geen self-drive nodig</li>
               </ul>
             </article>
@@ -409,22 +496,20 @@
             <article class="card" role="listitem">
               <h3>Eten &amp; drank</h3>
               <ul class="bullets bullets--tight">
-                <li><strong>Dag 1 avond:</strong> Geroosterd lam (traditioneel), zuurkoolgroenten, feta, salades, raki</li>
+                <li><strong>Dag 1 avond:</strong> Geroosterd lam, zuurkoolgroenten, feta, salades, raki</li>
                 <li><strong>Dag 2 ochtend:</strong> Lokaal ontbijt (honing &amp; melk van herders)</li>
-                <li><strong>Dag 2 avond:</strong> Typisch Dibra-diner (rijst, vlees: rund, geit, lam)</li>
+                <li><strong>Dag 2 avond:</strong> Typisch Dibra-diner (rijst, rund, geit, lam)</li>
                 <li><strong>Water &amp; Raki:</strong> inbegrepen</li>
                 <li><strong>Extra drank:</strong> bier, wijn, cocktails ter plaatse bijbetalen</li>
               </ul>
             </article>
 
             <article class="card" role="listitem">
-              <h3>Activiteiten &amp; avontuur</h3>
+              <h3>Weer &amp; licht</h3>
               <ul class="bullets bullets--tight">
-                <li><strong>Paintball:</strong> 17:00 dag 1 in bos bij Fushë Studën (professioneel, natuurlijke kleuren)</li>
-                <li><strong>Rafting:</strong> 12 km Drini rivier dag 2 (2u30, interessant watergedeelte)</li>
-                <li><strong>Wijnproeverij:</strong> Casual tasting met lokale wijnen bij maaltijden</li>
-                <li><strong>Verkenning:</strong> Ochtend dag 2 in Shebenik (paar uur)</li>
-                <li><strong>Dag 3 chill:</strong> Strand (Cape Rodoni), stad (Tirana) of pool – naar voorkeur</li>
+                <li>Het kan snel <strong>30°C</strong> of meer worden</li>
+                <li>Donker rond <strong>20u30</strong>; vroeg licht rond <strong>4u</strong></li>
+                <li>We leven waarschijnlijk vroeger en staan dus altijd op tijd op</li>
               </ul>
             </article>
           </div>
@@ -439,34 +524,19 @@
 
           <div class="outro__box">
             <p>
-              <strong>Plan bevestigd door Elton:</strong> Shebenik morning → paintball → shepherd hut dag 1 → bergontbijt &amp; verkenning → rafting Drini dag 2 → guesthouse Dibra → zondag chill (strand, stad of pool) → terug naar luchthaven.
+              <strong>Plan bevestigd door Elton:</strong> Shebenik morning → paintball → shepherd hut dag 1 → bergontbijt &amp; verkenning → rafting Drini dag 2 → guesthouse Dibra → zondag hike + wine-tasting picnic (Krujë of remote) → terug naar luchthaven.
             </p>
             <p>
               <strong>Budget:</strong> €6.000 dekt alles (transport, voertuigen, accomodatie, eten, activiteiten, gidsen). Wijn &amp; extra cocktails ter plaatse bijbetalen.
             </p>
             <p>
-              <strong>Next step:</strong> Elton stuurt gedetailleerde kostennota en bevestiging als dag 3 optie definitief is (voorkeur: Cape Rodoni beach).
+              <strong>Next step:</strong> Zondag definitief kiezen: <strong>Krujë hike</strong> of <strong>remote bergwandeling</strong>.
             </p>
           </div>
         </div>
       </section>
 
-      <section class="section mapSection" id="map">
-        <div class="container">
-          <header class="chapter chapter--minor">
-            <h2>Route op de kaart</h2>
-          </header>
-          <div class="mapEmbed">
-            <iframe
-              src="https://www.google.com/maps/d/u/0/embed?mid=18tH8tZeOAE0mmHqT03TarZPTk0D8tt4&ehbc=2E312F&noprof=1"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-      </section>
-
-      <footer class="footer">
+<footer class="footer">
         <div class="container">
           <div class="footer__small">Stag Weekend Laurence – Albanië · 12–14 juni · private adventure trip</div>
         </div>

@@ -139,6 +139,11 @@ function setStickyContext({ dayName, dayIndex, dayTotal }) {
   else stickyMeta.textContent = '—';
 }
 
+function setStickyPlanContext(planName) {
+  if (!stickyPlan) return;
+  stickyPlan.textContent = planName || 'ALGEMEEN';
+}
+
 function clamp01(n) {
   return Math.max(0, Math.min(1, n));
 }
@@ -161,6 +166,7 @@ window.addEventListener('resize', () => {
 });
 
 const daySentinels = Array.from(document.querySelectorAll('[data-role="sentinel-day"]'));
+const planSentinels = Array.from(document.querySelectorAll('[data-role="sentinel-plan"]'));
 
 function readingLinePx() {
   const h = stickyHeader?.getBoundingClientRect().height ?? 0;
@@ -181,6 +187,10 @@ function scheduleDayUpdate() {
   rafId = window.requestAnimationFrame(() => {
     rafId = 0;
     const linePx = readingLinePx();
+
+    const activePlanEl = lastSentinelAboveLine(planSentinels, linePx);
+    setStickyPlanContext(activePlanEl?.dataset?.plan || 'ALGEMEEN');
+
     const activeDayEl = lastSentinelAboveLine(daySentinels, linePx);
 
     if (!activeDayEl) {
@@ -208,4 +218,5 @@ if (themeToggle) {
 
 // Initial context
 setStickyContext({ dayName: 'Intro', dayIndex: null, dayTotal: null });
+setStickyPlanContext('ALGEMEEN');
 scheduleDayUpdate();
